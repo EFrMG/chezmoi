@@ -144,3 +144,6 @@ alias uvup='uv tool upgrade --all'
 
 # Cmake
 alias cmc='cmake -B build && cmake --build build --j8'
+
+# Mise
+alias me='mise exec --'

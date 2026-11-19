@@ -9,7 +9,17 @@
   "session": {
     "sidebar": "hide",
     "scrollbar": false,
-    "thinking": "hide"
+    "thinking": "hide",
+    "permissions": "prompt",
+    "verbosity": "medium"
   },
-  "animations": true
+  "animations": true,
+  "prompt": {
+    "image_preview": true,
+    "paste": "full"
+  },
+  "tabs": {
+    "mode": "auto",
+    "layout": "horizontal"
+  }
 }

@@ -1,25 +1,26 @@
 {
   "bar": {
-    "centerAnchor": "omarchy.clock",
+    "background": "opaque",
     "layout": {
       "center": [
-        {
-          "id": "omarchy.weather"
-        },
         {
           "format": "ddd d MMM h:mm AP",
           "formatAlt": "d MMMM 'W'ww yyyy",
           "id": "omarchy.clock",
           "verticalFormat": "HH\n—\nmm"
-        },
-        {
-          "id": "omarchy.keyboard-layout"
-        },
-        {
-          "id": "omarchy.system-update"
-        },
+        }
+      ],
+      "centerBegin": [
         {
           "id": "omarchy.indicators"
+        },
+        {
+          "id": "omarchy.weather"
+        }
+      ],
+      "centerEnd": [
+        {
+          "id": "omarchy.system-update"
         }
       ],
       "left": [
@@ -35,6 +36,9 @@
           "id": "omarchy.tray"
         },
         {
+          "id": "omarchy.keyboard-layout"
+        },
+        {
           "id": "omarchy.microphone"
         },
         {
@@ -44,7 +48,7 @@
           "id": "omarchy-watch-clipboard"
         },
         {
-          "id": "francisco.cpu-temperature"
+          "id": "omarchy-cpu-temperature"
         },
         {
           "id": "omarchy.agents"
@@ -58,10 +62,14 @@
         {
           "id": "omarchy.power"
         }
+      ],
+      "tray": [
+        {
+          "id": "superwhisper.panel"
+        }
       ]
     },
-    "position": "bottom",
-    "transparent": false
+    "position": "bottom"
   },
   "cloneSourceRestores": [
     "francisco.emojis",
@@ -71,7 +79,8 @@
   "disabledPlugins": [
     "omarchy.emojis",
     "omarchy.menu",
-    "omarchy.clipboard"
+    "omarchy.clipboard",
+    "omarchy.wifiqr"
   ],
   "idle": {
     "lock": 480,
