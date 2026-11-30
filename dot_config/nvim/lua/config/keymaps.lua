@@ -175,6 +175,16 @@ map("n", "<leader>ag", function()
   utils.view_git_version()
 end, { desc = "Git: Retrieve file from history" })
 
+-- Open all modified / added files (as shown by git status)
+map("n", "<leader>as", function()
+  utils.open_git_status_files()
+end, { desc = "Git: Open modified & added files" })
+
+-- Pick a commit and open all files it added or modified
+map("n", "<leader>av", function()
+  utils.open_commit_files()
+end, { desc = "Git: Open files from a commit" })
+
 -- Copy relative or absolute path of current file
 map("n", "<leader>ac", function()
   utils.copy_path(false)
