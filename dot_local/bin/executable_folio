@@ -1,0 +1,3 @@
+#!/bin/bash
+# Shim: Folio was removed in favour of Nautilus, but some Omarchy scripts still launch `folio <dir>` by name (omarchy-launch-files[-cwd], omarchy-theme-bg-install, omarchy-install-gaming-retroarch). They only ever pass a folder path.
+exec nautilus --new-window "$@"

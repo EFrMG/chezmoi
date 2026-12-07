@@ -31,3 +31,5 @@ require("modules.workspacerules")
 
 -- Toggle config flags dynamically.
 require("default.hypr.toggles")
+
+require("modules.disable-titlebars")

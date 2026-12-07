@@ -51,7 +51,15 @@
           "id": "omarchy-cpu-temperature"
         },
         {
-          "id": "omarchy.agents"
+          "id": "omarchy.agents",
+          "providers": {
+            "openrouter": {
+              "enabled": false
+            },
+            "copilot": {
+              "enabled": false
+            }
+          }
         },
         {
           "id": "omarchy.network"
@@ -82,6 +90,16 @@
     "omarchy.clipboard",
     "omarchy.wifiqr"
   ],
+  "dock": {
+    "pinned": [
+      "folio",
+      "omarchy-agent",
+      "omacalc",
+      "omawrite"
+    ],
+    "position": "right",
+    "visibility": "off"
+  },
   "idle": {
     "lock": 480,
     "screensaver": 150

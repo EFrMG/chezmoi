@@ -181,7 +181,7 @@ map("n", "<leader>as", function()
 end, { desc = "Git: Open modified & added files" })
 
 -- Pick a commit and open all files it added or modified
-map("n", "<leader>av", function()
+map("n", "<leader>aS", function()
   utils.open_commit_files()
 end, { desc = "Git: Open files from a commit" })
 

@@ -1,0 +1,5 @@
+// Personal XKB options. libxkbcommon reads ~/.config/xkb before /etc/xkb, so this file shadows Omarchy's /etc/xkb/rules/evdev: include it first (%E = /etc/xkb), which in turn includes the system rules.
+! include %E/evdev
+
+! option = symbols
+  francisco:scroll_lock_noaction = +francisco(scroll_lock_noaction)

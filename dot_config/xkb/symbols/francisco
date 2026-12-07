@@ -1,0 +1,11 @@
+// Scroll Lock keeps its keysym (so Hyprland bindings on Scroll_Lock still work) but no longer locks the ScrollLock modifier; the keyboard LED stays off.
+// xkeyboard-config 2.49 made this change necessary.
+partial modifier_keys
+xkb_symbols "scroll_lock_noaction" {
+  key <SCLK> {
+    type[Group1] = "ONE_LEVEL",
+    symbols[Group1] = [ Scroll_Lock ],
+    // NoAction() on a one-level key counts as "unset" and the default Scroll_Lock interpret (LockMods) still applies; an explicit do-nothing action blocks it.
+    actions[Group1] = [ SetMods(modifiers = none) ]
+  };
+};

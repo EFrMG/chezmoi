@@ -20,6 +20,8 @@ include "%L"
 # ffmpeg compress / convert
 # Compress video with VAAPI hardware acceleration for AMD (23x)
 <Multi_key> <c> <v> : "ffmpeg -init_hw_device vaapi=va:/dev/dri/renderD128 -filter_hw_device va -i INPUT.mp4 -vf 'format=nv12,hwupload' -c:v h264_vaapi -qp 28 -c:a copy OUTPUT.mp4"
+# Compress webm video
+<Multi_key> <c> <w> : "ffmpeg -i INPUT.mp4 -c:v libvpx-vp9 -row-mt 1 -global_quality:v 28 -b:v 0 -c:a libopus -b:a 128k OUTPUT.webm"
 # Compress video with VAAPI hardware acceleration (18x)
 <Multi_key> <c> <V> : "ffmpeg -hwaccel vaapi -vf 'format=nv12,hwupload' -hwaccel_output_format vaapi -i INPUT.mp4 -c:v h264_vaapi -qp 28 -c:a copy OUTPUT.mp4"
 # Compress video (less) (CPU)
